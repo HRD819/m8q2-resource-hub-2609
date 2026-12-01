@@ -3,6 +3,7 @@
   "code": "1-06",
   "title": "英美編目規則",
   "description": "本單元介紹英美編目規則。",
+  "updated": "2026-12-01",
   "materials": [
     {
       "title": "1-06 英美編目規則 Ch. 3",
@@ -13,11 +14,27 @@
     },
     {
       "title": "1-06 英美編目規則 Ch. 3",
-      "description": "英美編目規則第 3 章參考檔案的 PDF 版本。",
+      "description": "英美編目規則第 3 章補充講義的 PDF 版本。",
       "file_type": "PDF",
-      "status": "planned",
-      "note": "檔案名稱與 Dropbox 分享連結待提供。"
+      "filename": "1-06.英美編目規則Ch3.補充_(36p).pdf",
+      "dropbox_url": "https://www.dropbox.com/scl/fo/hh2vm7m9g4dae8lb6b9h5/ADmY-mmjTbUd97J8CyJ7zdI/1-06.%E8%8B%B1%E7%BE%8E%E7%B7%A8%E7%9B%AE%E8%A6%8F%E5%89%87Ch3.%E8%A3%9C%E5%85%85_%2836p%29.pdf?rlkey=hqvuoegv9g4xzim0iyerlkfs9&dl=1",
+      "updated": "2026-12-01"
     }
   ],
-  "supplements": []
+  "supplements": [],
+  "activities": [
+    {
+      "title": "(作業4)1-06英文編目作業",
+      "type": "Word（DOCX）",
+      "description": "英美編目作業的 Word 檔案。",
+      "url": "https://www.dropbox.com/scl/fo/hh2vm7m9g4dae8lb6b9h5/AJWm1SchrcbYLh6UvMDZIEk/%28%E4%BD%9C%E6%A5%AD4%291-06%E8%8B%B1%E6%96%87%E7%B7%A8%E7%9B%AE%E4%BD%9C%E6%A5%AD.docx?rlkey=hqvuoegv9g4xzim0iyerlkfs9&dl=1",
+      "url_label": "下載 (作業4)1-06英文編目作業 Word（DOCX）檔案",
+      "attachments": [
+        {
+          "label": "開啟 1-06 作業參考網頁",
+          "url": "https://is.gd/zm8A32"
+        }
+      ]
+    }
+  ]
 }

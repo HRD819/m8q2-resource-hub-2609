@@ -72,6 +72,13 @@ test("目前課程包含已規劃的單元編號", async () => {
   assert.equal(courses[0].units[4].activities[0].attachments[0].url, "https://www.dropbox.com/scl/fo/hh2vm7m9g4dae8lb6b9h5/AHH4vdXqj4RujgrBEOJYxr8/%28%E4%BD%9C%E6%A5%AD2%291-04%E5%8D%A1%E7%89%87%E7%9B%AE%E9%8C%84%E8%AA%AA%E6%98%8E.pdf?rlkey=hqvuoegv9g4xzim0iyerlkfs9&dl=1");
   assert.equal(courses[1].units[3].activities_note, "本單元預計有數個線上作業；題目、連結與繳交方式待提供。");
   assert.equal(courses[0].units[5].supplements[0].url, "https://www.booklife.com.tw/baike-detail/9/1279");
+  assert.equal(courses[0].units[5].activities[0].title, "(作業3)1-05中國編目規則作業");
+  assert.equal(courses[0].units[5].activities[0].type, "Word（DOCX）");
+  assert.equal(courses[0].units[5].activities[0].url, "https://www.dropbox.com/scl/fo/hh2vm7m9g4dae8lb6b9h5/ABRrjUdLfauDXiQzgyOwMSE/%28%E4%BD%9C%E6%A5%AD3%291-05%E4%B8%AD%E5%9C%8B%E7%B7%A8%E7%9B%AE%E8%A6%8F%E5%89%87%E4%BD%9C%E6%A5%AD.docx?rlkey=hqvuoegv9g4xzim0iyerlkfs9&dl=1");
+  assert.equal(courses[0].units[6].materials[1].filename, "1-06.英美編目規則Ch3.補充_(36p).pdf");
+  assert.equal(courses[0].units[6].activities[0].title, "(作業4)1-06英文編目作業");
+  assert.equal(courses[0].units[6].activities[0].url, "https://www.dropbox.com/scl/fo/hh2vm7m9g4dae8lb6b9h5/AJWm1SchrcbYLh6UvMDZIEk/%28%E4%BD%9C%E6%A5%AD4%291-06%E8%8B%B1%E6%96%87%E7%B7%A8%E7%9B%AE%E4%BD%9C%E6%A5%AD.docx?rlkey=hqvuoegv9g4xzim0iyerlkfs9&dl=1");
+  assert.equal(courses[0].units[6].activities[0].attachments[0].url, "https://is.gd/zm8A32");
   assert.deepEqual(courses[1].units.map((unit) => unit.unit), [0, 1, 2, 3, 4, 5, 6, 7, 8]);
   assert.deepEqual(courses[1].units.map((unit) => unit.code), ["1-00", "1-01", "1-02", "1-03", "1-04", "1-05", "1-06", "1-07", "1-08"]);
   assert.equal(courses[1].activities.length, 1);
@@ -102,8 +109,8 @@ test("正式教材提供個別 Dropbox 下載網址，未上傳教材維持 plan
   const availableReferenceMaterials = referenceMaterials.filter((material) => material.status !== "planned");
   assert.equal(materials.length, 44);
   assert.equal(demos.length, 0);
-  assert.equal(planned.length, 10);
-  assert.equal(availableInformationOrganizationMaterials.length, 22);
+  assert.equal(planned.length, 9);
+  assert.equal(availableInformationOrganizationMaterials.length, 23);
   assert.equal(availableReferenceMaterials.length, 12);
   for (const material of demos) {
     assert.equal(material.is_demo, true);

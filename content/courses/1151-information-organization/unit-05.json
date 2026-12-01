@@ -3,6 +3,7 @@
   "code": "1-05",
   "title": "中國編目規則",
   "description": "本單元介紹中國編目規則第三版的不同部分。",
+  "updated": "2026-12-01",
   "materials": [
     {
       "title": "1-05_01 中國編目規則第三版：總則",
@@ -91,6 +92,15 @@
       "description": "1-05_01 總則的補充閱讀，開啟 Booklife 網頁。",
       "url": "https://www.booklife.com.tw/baike-detail/9/1279",
       "updated": "2026-09-04"
+    }
+  ],
+  "activities": [
+    {
+      "title": "(作業3)1-05中國編目規則作業",
+      "type": "Word（DOCX）",
+      "description": "中國編目規則作業的 Word 檔案。",
+      "url": "https://www.dropbox.com/scl/fo/hh2vm7m9g4dae8lb6b9h5/ABRrjUdLfauDXiQzgyOwMSE/%28%E4%BD%9C%E6%A5%AD3%291-05%E4%B8%AD%E5%9C%8B%E7%B7%A8%E7%9B%AE%E8%A6%8F%E5%89%87%E4%BD%9C%E6%A5%AD.docx?rlkey=hqvuoegv9g4xzim0iyerlkfs9&dl=1",
+      "url_label": "下載 (作業3)1-05中國編目規則作業 Word（DOCX）檔案"
     }
   ]
 }
