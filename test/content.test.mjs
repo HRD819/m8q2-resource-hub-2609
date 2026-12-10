@@ -83,6 +83,10 @@ test("目前課程包含已規劃的單元編號", async () => {
   assert.deepEqual(courses[1].units.map((unit) => unit.code), ["1-00", "1-01", "1-02", "1-03", "1-04", "1-05", "1-06", "1-07", "1-08"]);
   assert.equal(courses[1].units[8].materials[1].filename, "1-08.人物資訊ch10(75p).pdf");
   assert.equal(courses[1].units[8].materials[1].dropbox_url, "https://www.dropbox.com/scl/fo/n6t58erhaxydbotcethla/AObTw72UQPV5PrsDZUblwkE/1-08.%E4%BA%BA%E7%89%A9%E8%B3%87%E8%A8%8Ach10%2875p%29.pdf?rlkey=06hzk7tsmxq2ulw7husgp5j1g&dl=1");
+  assert.equal(courses[1].units[5].materials[1].filename, "1-05.新聞資訊_ch9-4_251121(90p).pdf");
+  assert.equal(courses[1].units[5].supplements[0].title, "1-05.新聞資訊_補充)新聞的脈絡範例_媒體不會讓你看見的新聞190326.docx");
+  assert.equal(courses[1].units[6].materials[1].filename, "1-06.媒體與資訊識讀(90p)_251120(p.36).pdf");
+  assert.equal(courses[1].units[6].supplements[0].title, "1-06.媒體與資訊識讀_補充)郵寄兒童事實查核報告211019.docx");
   assert.equal(courses[1].activities.length, 1);
   const finalActivity = courses[1].activities[0];
   assert.deepEqual(finalActivity.instructions, [
@@ -111,9 +115,9 @@ test("正式教材提供個別 Dropbox 下載網址，未上傳教材維持 plan
   const availableReferenceMaterials = referenceMaterials.filter((material) => material.status !== "planned");
   assert.equal(materials.length, 44);
   assert.equal(demos.length, 0);
-  assert.equal(planned.length, 8);
+  assert.equal(planned.length, 6);
   assert.equal(availableInformationOrganizationMaterials.length, 23);
-  assert.equal(availableReferenceMaterials.length, 13);
+  assert.equal(availableReferenceMaterials.length, 15);
   for (const material of demos) {
     assert.equal(material.is_demo, true);
     assert.match(material.dropbox_url, /^https:\/\/(?:[^/]+\.)?dropbox\.com\//);

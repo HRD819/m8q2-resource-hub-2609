@@ -3,6 +3,7 @@
   "code": "1-05",
   "title": "新聞資訊 Ch. 9-4",
   "description": "本單元介紹新聞資訊。",
+  "updated": "2026-12-10",
   "materials": [
     {
       "title": "1-05 新聞資訊 Ch. 9-4",
@@ -15,11 +16,19 @@
       "title": "1-05 新聞資訊 Ch. 9-4",
       "description": "新聞資訊的 PDF 版本。",
       "file_type": "PDF",
-      "status": "planned",
-      "note": "檔案名稱與 Dropbox 個別下載連結待提供。"
+      "filename": "1-05.新聞資訊_ch9-4_251121(90p).pdf",
+      "dropbox_url": "https://www.dropbox.com/scl/fo/n6t58erhaxydbotcethla/ANbrdvxtrZy_SD-bpzTdukM/1-05.%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A_ch9-4_251121%2890p%29.pdf?rlkey=06hzk7tsmxq2ulw7husgp5j1g&dl=1",
+      "updated": "2026-12-10"
     }
   ],
   "activities_note": "本單元預計有數個線上作業；題目、連結與繳交方式待提供。",
   "activities": [],
-  "supplements": []
+  "supplements": [
+    {
+      "title": "1-05.新聞資訊_補充)新聞的脈絡範例_媒體不會讓你看見的新聞190326.docx",
+      "description": "新聞資訊補充資料的 Word 檔案。",
+      "url": "https://www.dropbox.com/scl/fo/n6t58erhaxydbotcethla/ADdXjswNXFF7_bs_LaQvm7U/1-05.%E6%96%B0%E8%81%9E%E8%B3%87%E8%A8%8A_%E8%A3%9C%E5%85%85%29%E6%96%B0%E8%81%9E%E7%9A%84%E8%84%88%E7%B5%A1%E7%AF%84%E4%BE%8B_%E5%AA%92%E9%AB%94%E4%B8%8D%E6%9C%83%E8%AE%93%E4%BD%A0%E7%9C%8B%E8%A6%8B%E7%9A%84%E6%96%B0%E8%81%9E190326.docx?rlkey=06hzk7tsmxq2ulw7husgp5j1g&dl=1",
+      "updated": "2026-12-10"
+    }
+  ]
 }
